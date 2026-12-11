@@ -44,8 +44,6 @@
 | [K-Dex](https://github.com/Kxoxxy/kxoxxy-dex) | 한국어 포켓몬 도감 + 팀 빌더, 매일 만나는 포켓몬 | Next.js · PostgreSQL | ✅ 운영 중 |
 | [언노티 (Unkxoxxy)](https://github.com/Kxoxxy/Unkxoxxy) | 고민을 한 줄 적으면 철학자의 명언과 해석으로 다른 관점을 건네는 웹앱 · [써보기](https://unkxoxxy.vercel.app) | Web · Vercel | ✅ 배포 |
 | [PokeTokenLite](https://github.com/Kxoxxy/poketoken-lite) | Claude Code 토큰 사용량으로 포켓몬을 키우는 Windows 트레이 앱 | Node.js · Electron | 🔨 진행 중 |
-| 맛트로 (Mattro) | 광고·체험단 없이 친구들 별점만 보는 맛집지도 · [써보기](https://mattro.expo.app) | Expo · Supabase · 카카오맵 | 🔨 진행 중 |
-| 너티 (Knotty) | 하루 한 줄 명언 아래 그림과 글로 남기는 흑백 그림일기 | React Native · Expo | 🔨 MVP |
 | [Kxoxxy Pop](https://github.com/Kxoxxy/kxoxxy-pop) | 화면 가장자리에 숨어 있다 나오는 데스크톱 메모 | Tauri · React | 🔨 MVP |
 | [knotticker](https://github.com/Kxoxxy/knotticker) | 인터넷 없이(폐쇄망에서도) 쓰는 Windows 스티커 메모 | Python | ✅ 사용 중 |
 | [dotfiles](https://github.com/Kxoxxy/dotfiles) | 어느 기계에서든 같은 Claude Code 환경을 쓰기 위한 설정 모음 | Shell | ✅ 사용 중 |

@@ -3,7 +3,7 @@
 레거시 빌링 시스템을 운영하면서, 그걸 현대적으로 다시 설계하는 일에 관심이 많은 백엔드 개발자예요.
 
 #### 🧾 About
-- 케이블 방송사 빌링(청구·수납) 시스템을 운영·개발하고 있어요. (SI 상주)
+- 케이블 방송사 빌링(청구·수납) 시스템을 운영·개발하고 있어요. (SM)
 - Java · Oracle 레거시 위에서 결제 연동, SQL 튜닝, 배치, 마이그레이션을 주로 다뤄요.
 - 그 도메인 경험을 Kotlin + Spring Boot로 다시 구현하는 [my-billing-engine](https://github.com/Kxoxxy/my-billing-engine)을 만들고 있어요.
 - 퇴근 후에는 Claude Code와 함께 작은 앱을 만들고, 철학 에세이를 써요.
